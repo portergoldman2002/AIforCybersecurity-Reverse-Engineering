@@ -1,0 +1,27 @@
+{
+    "scope": "Fixed-seed demonstration data; not a reproduction of published research metrics.",
+    "training_samples": 32,
+    "validation_samples": 8,
+    "epochs": 2,
+    "seed": 440,
+    "training": {
+        "accuracy": 0.9140625,
+        "precision": 0.3037974683544304,
+        "recall": 1.0,
+        "f1": 0.46601941747572817,
+        "true_positives": 24,
+        "true_negatives": 561,
+        "false_positives": 55,
+        "false_negatives": 0
+    },
+    "validation": {
+        "accuracy": 0.91875,
+        "precision": 0.3157894736842105,
+        "recall": 1.0,
+        "f1": 0.4799999999999999,
+        "true_positives": 6,
+        "true_negatives": 141,
+        "false_positives": 13,
+        "false_negatives": 0
+    }
+}
